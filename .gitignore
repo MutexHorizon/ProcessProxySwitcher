@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+payload/
+*.exe
+*.log
+*.json
+.env*
+*.pfx
+*.pem
+*.key
